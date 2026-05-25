@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Spotify App",
+    "slug": "spotify-apk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.daniel.spotifyapp"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "51987d45-e2e4-4431-a724-b8922df58cb2"
+      }
+    }
+  }
+}
